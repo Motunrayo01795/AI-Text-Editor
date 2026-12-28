@@ -1,4 +1,4 @@
-# Error-Message Bioinformatics Assistant
+# Text Editor for AI outputs
 
 ## What it does
 This app collects messy AI generated text from users and edits it by removing excessive symbols such as hyphens, slashes and quotes. It also rewrites the text in a user specified tone while making sure the meaning of the text reamins the same.
