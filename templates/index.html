@@ -1,0 +1,16 @@
+<h1>AI Text Editor</h1>
+<p>Remove private information. Your text is sent to Google's Gemini.</p>
+
+<form method="post">
+    <textarea name="original" rows="10" cols="70">{{ original }}</textarea>
+    <p>Choose a tone:</p>
+    <select name="tone">
+        <option value="academic" {% if tone == "academic" %}selected{% endif %}>Academic</option>
+        <option value="formal" {% if tone == "formal" %}selected{% endif %}>Formal</option>
+        <option value="natural, human-sounding" {% if tone == "natural, human-sounding" %}selected{% endif %}>Humanize</option>
+        <option value="creative" {% if tone == "creative" %}selected{% endif %}>Creative</option>
+</select>
+    <button type="submit">Edit</button>
+</form>
+
+<div style="white-space: pre-wrap">{{ result }}</div>
